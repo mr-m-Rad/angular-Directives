@@ -1,0 +1,12 @@
+<main>
+  <app-learning-resources />
+  <hr />
+  <app-auth />
+  <p *appAuth="'admin'" class="protected-content admin">
+    Only admin should see
+  </p>
+  <p *appAuth="'user'" class="protected-content">Only user should see</p>
+  <p *appAuth="'guest'" class="protected-content authenticated">
+    Only guest should see
+  </p>
+</main>
